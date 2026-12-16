@@ -1,0 +1,9 @@
+{
+  "name": "cannon-duel",
+  "version": "1.0.0",
+  "description": "Two-player online artillery duel for the browser. HTML5 canvas + Node.js WebSockets.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}
